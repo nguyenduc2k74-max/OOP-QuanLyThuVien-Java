@@ -1,0 +1,6 @@
+# Quản lý thư viện - Thực hành OOP (Java)
+- `model`: `ITinhTien`, `Sach`, `SachGiaoKhoa`, `SachThamKhao`
+- `exception`: `DuLieuKhongHopLeException`, `KhongTimThaySachException`
+- `service`: `DSSach`
+- `io`: `FileSachManager`
+- `app`: `Main`
